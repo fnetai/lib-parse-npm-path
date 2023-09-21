@@ -7,7 +7,7 @@ targets:
           enabled: true
           name: fnet-parse-npm-path
         name: "@flownet/lib-parse-npm-path"
-        version: 0.1.4
+        version: 0.1.5
     build:
-      id: fa536937-27f7-404e-a9fe-11322d6b5b5a
-      ts: 1694381342627
+      id: 56f361c5-15aa-427c-ac97-ff8e0205587d
+      ts: 1695316162425
