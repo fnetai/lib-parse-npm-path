@@ -1,6 +1,5 @@
 name: lib-parse-npm-path
-features:
-  browser: true
+  
 inputs:
   - name: path
     type: string

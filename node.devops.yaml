@@ -1,13 +1,7 @@
 targets:
   - name: npm
     enabled: true
-    deploy:
-      params:
-        bin:
-          enabled: true
-          name: fnet-parse-npm-path
-        name: "@flownet/lib-parse-npm-path"
-        version: 0.1.6
-    build:
-      id: 0rSzv2yyjR-qSyhxLaW84i1d
-      ts: 1696559222649
+    params:
+      bin: fnet-parse-npm-path
+      name: "@flownet/lib-parse-npm-path"
+      version: 0.1.7

@@ -12,7 +12,7 @@ export default ({ path }) => {
     if ((match = path.match(scopedPattern))) {
         return {
             path,
-            package: '@' + match[1], // '@' karakterini ekledik
+            package: '@' + match[1],
             subpath: match[2] || null
         };
     } else if ((match = path.match(simplePattern))) {
@@ -22,6 +22,6 @@ export default ({ path }) => {
             subpath: match[2] || null
         };
     }
-
-    return null; // Return null if the format isn't recognized
+    
+    return null;
 }
