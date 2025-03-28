@@ -1,7 +1,0 @@
-targets:
-  - name: npm
-    enabled: true
-    params:
-      bin: fnet-parse-npm-path
-      name: "@flownet/lib-parse-npm-path"
-      version: 0.1.7

@@ -1,7 +1,5 @@
 name: lib-parse-npm-path
-  
-inputs:
-  - name: path
-    type: string
-    required: true
-    description: The path to parse
+
+features:
+  app: false
+  cli: false
