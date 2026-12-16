@@ -1,6 +1,6 @@
 npm-publish:
   type: npm
   enabled: true
-  version: 0.1.9
+  version: 0.1.10
   params:
     name: "@fnet/parse-npm-path"
