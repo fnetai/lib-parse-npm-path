@@ -1,7 +1,0 @@
-name: lib-parse-npm-path
-
-s::repo.url: https://gitlab.com/fnetai/lib-parse-npm-path.git
-
-features:
-  app: false
-  cli: false

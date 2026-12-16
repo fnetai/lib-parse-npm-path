@@ -1,0 +1,10 @@
+name: lib-parse-npm-path
+
+ai::name: "@fnet/parse-npm-path"
+s::repo.url: https://github.com/fnetai/lib-parse-npm-path.git
+
+features:
+  runtime:
+    type: bun
+  app: false
+  cli: false
